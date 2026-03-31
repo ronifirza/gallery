@@ -21,7 +21,7 @@
 <body>
     <nav class="navbar navbar-expand-lg navbar-light sticky-top mb-4">
         <div class="container">
-            <a class="navbar-brand fw-bold text-primary" href="{{ url('/foto') }}">SNAPGALLERY</a>
+            <a class="navbar-brand fw-bold text-primary" href="{{ url('/foto') }}">GaleriROni</a>
             <div class="d-flex align-items-center">
                 <a href="{{ url('/foto/create') }}" class="btn btn-primary btn-sm me-3"><i class="bi bi-plus-lg"></i> Unggah Foto</a>
                 
